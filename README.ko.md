@@ -32,7 +32,7 @@ upstream  = abue-ammar/tinycast         # 공식, fetch만
 
 - 새로 설치하면 Mac의 첫 번째 언어가 지원 언어일 때 그 언어로, 아니면 영어로 시작하고, 그 선택을 저장한다. 이후 Mac 언어를 따라가지 않는다.
 - 바꾸려면 설정 ▸ General ▸ Language. 앱을 다시 실행해야 적용된다.
-- 저장된 값은 앱별 `AppleLanguages`(`defaults read com.tinycast.app.dev AppleLanguages`)다.
+- 저장된 값은 앱별 `AppleLanguages`(`defaults read com.abueammar.tinycast.dev AppleLanguages`)다.
 - 설정을 건드리지 않고 한 번만 보려면 `-AppleLanguages '(ko)'`로 Debug 빌드를 실행한다.
 - 검색은 macOS 언어 목록을 따로 읽으므로 앱 언어와 별개로 동작한다.
 
@@ -42,8 +42,8 @@ upstream  = abue-ammar/tinycast         # 공식, fetch만
 
 | | bundle id | 앱 |
 | --- | --- | --- |
-| brew 공식 | `com.tinycast.app` | `/Applications/Tinycast.app` |
-| 이 포크 Debug | `com.tinycast.app.dev` | `/Applications/Tinycast Dev.app` |
+| brew 공식 | `com.abueammar.tinycast` | `/Applications/Tinycast.app` |
+| 이 포크 Debug | `com.abueammar.tinycast.dev` | `/Applications/Tinycast Dev.app` |
 
 설정·클립보드·TCC·로그인 항목이 bundle id로 갈라지므로 둘을 같이 써도 데이터가 덮이지 않는다. **같은 글로벌 핫키는 양쪽에서 잡지 말 것.**
 
@@ -110,4 +110,4 @@ Tinycast는 AGPL-3.0이다. **지인에게 한글본을 나눠 주는 것 자체
 - 지인 머신에서 `/Applications/Tinycast.app`을 한글본으로 덮어쓰게 안내하기
 - 소스 없이 `Tinycast Dev.app`만 보내기
 
-줄 때는 `Tinycast Dev.app`(`com.tinycast.app.dev`)과 이 저장소 링크를 같이 주고, 공식 앱과 bundle id가 다르다고 말하면 된다. self-signed라 Gatekeeper 경고가 날 수 있다.
+줄 때는 `Tinycast Dev.app`(`com.abueammar.tinycast.dev`)과 이 저장소 링크를 같이 주고, 공식 앱과 bundle id가 다르다고 말하면 된다. self-signed라 Gatekeeper 경고가 날 수 있다.
